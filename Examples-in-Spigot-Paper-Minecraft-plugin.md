@@ -47,4 +47,4 @@ public class Stats implements CommandExecutor {
 }
 ```
 
-And just like that, we removed all of "new (...)" from your Main file! 
+And just like that, we removed all of "new (...)" from your Main class file! 
